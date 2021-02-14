@@ -56,8 +56,20 @@ Release v1.02(2):
 Release v.1.02(3):
 1. Additions:
 
+   - None
 
-2. Deletions:
+2. Deletions: 
 
+   - None
 
+3. Fixes:
 
+   - Fixed a bug where the game would crash when the carrier flagship had spawned the maximum amount of units
+   - Fixed a bug where the Creator Mech was unable to fire
+   - Fixed a bug that would destroy blocks when liquid living steel ran over them
+   - Fixed a bug that the living steel Infusion chamber would sometimes stop producing
+   - Fixed several bugs that would crash the game if played on multiplayer when:
+       - A turret shoots
+       - Liquid Living Steel was on the floor
+   - Fixed a bug that made the living steel walls have only 40 hp
+   - Fixed a bug that would make enemies instantly die from an air arc attack
