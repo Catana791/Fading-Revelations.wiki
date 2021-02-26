@@ -73,3 +73,13 @@ Release v.1.02(3):
        - Liquid Living Steel was on the floor
    - Fixed a bug that made the living steel walls have only 40 hp
    - Fixed a bug that would make enemies instantly die from an air arc attack
+
+v1.03:
+
+Additions:
+
+
+   - A new drill! It is VERY fast but needs liquid living steel as a coolant and just won't work if it is not supplied with it. Do NOT use an overdrive dome because it will boost the drill to oblivion! (I mean if you can supply it with enough liquid and have like 7 conveyors going out of it you could sustain that speed but even a liquid source from the sandbox mode starts to struggle at that point).
+
+   - A new (kinda new, I already had it in a different but old mod of mine) drone! Shoots with a miniature Lancer and looks super good while doing so! (Yes, got a bit lazy on the sprite. It is just the sprite from the old (pre-v6) example mod but it is just a placeholder so no need to worry).
+
