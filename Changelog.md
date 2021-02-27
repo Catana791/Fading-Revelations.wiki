@@ -83,3 +83,8 @@ Additions:
 
    - A new (kinda new, I already had it in a different but old mod of mine) drone! Shoots with a miniature Lancer and looks super good while doing so! (Yes, got a bit lazy on the sprite. It is just the sprite from the old (pre-v6) example mod but it is just a placeholder so no need to worry).
 
+v1.04:
+
+Additions:
+
+ - Nano ammo! It does little damage but infects enemies with nano bots that then in turn burn enemies from the inside for about 130 seconds! (A long time!)
