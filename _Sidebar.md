@@ -1,2 +1,3 @@
-1. Home page and common questions
-2. Changelog
+1. Blocks
+2. Units
+3. Items
